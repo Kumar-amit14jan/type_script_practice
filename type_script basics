@@ -1,0 +1,75 @@
+let user:string | number = "Amit";
+console.log(user);
+user = 12;
+console.log(user);
+
+// array 
+let arr :number [] = [1,2,3,4,5];
+console.log(arr);
+
+interface Product {
+    name:string;
+    brand:string;
+    price?:number;
+}
+
+const product:Product ={
+    name:"Amit",
+    brand:"Amit",
+    price:200
+} 
+
+console.log("check the interface:", product);
+
+const dob = new Date(1999 , 1 , 14);
+
+console.log("this is my dob :" , dob);
+
+
+function greet(message:string):string{
+    return "Hi" +" "+ message;
+}
+
+console.log("check the log" , greet("Amit"))
+
+
+// enumeration short form enum:
+
+enum OrderStatus{
+    ORDER_PLACED ="order placed",
+    PENDING ="Pending",
+    SHIPPED = "Shipped",
+    DELIVERED = "Delivered"
+}
+
+console.log("order status:" , OrderStatus.ORDER_PLACED);
+
+
+const result:{name:string , marks:number} ={
+    name :"Amit",
+    marks: 22
+}
+//  this is the authentication form interface which is a cool thing
+
+interface AuthForm {
+    name:string,
+    onReset:(e:any) =>void,
+    onSubmit:(e:any)=>void
+
+}
+
+const Login :AuthForm = {
+    name:"Amit",
+    onReset:(e:any)=>{
+
+    },
+    onSubmit:(e:any)=>{
+
+    }
+}
+
+console.log("login form example:", Login)
+
+
+
+
